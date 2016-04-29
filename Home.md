@@ -4,8 +4,8 @@
 
 Inside this Wiki is the daily-documentation, the burn-down chart, a reference guide to solving different problems, and other pertinent-miscellaneous information regarding the project.
 
-# Group Number: 3
+## Group Number: 3
 
-# Twitter Name: TweetTweet
+## Twitter Name: TweetTweet
 
-# Team Members: Matt, Mitch, Run and Ray
+## Team Members: Matt, Mitch, Run and Ray
