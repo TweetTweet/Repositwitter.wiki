@@ -8,6 +8,7 @@ Matt (Who is writing this as you read it) is once again the scrum master. Thus, 
 
 Matt Created our wiki, adding seven pages; Home, Burn Down Chart, Daily Documentation, Ideas, References (useful utilities), Roles, and User Stores
 
-##Day 2: May 3rd 
+#Day 2: May 3rd 
 
 It begins! Today we got down to business - right away! 
+We had a not standup meeting, but a quick discussion for our plan of the day. Ray was to make the homepage for twitter today (start on it). After the class finished, we were amazed to see what he had accomplished. With the help of Matt in a few minor coding errors, Ray had successfully created a twitter template. He was able to overlay a profile picture from the internet onto another photo, the cover photo from twitter. He included the twitter logo as well in the top of the page that refreshed the page, JUST LIKE THE REAL TWITTER Does. Exellent work Ray! Matt got to work on fixing up the wiki, adding pages to it, creating content for each page, finding and editing a twitter logo for rays homepage, helping ray to be able to overload two images on top of each other. Mitch worked on the help page and offereded visual and technical advice for run in his coding prodedure. Run created our login page, which also looks GNARLY AS HECK! Using bootstrap he was able to create a functional login page that looks like not 1980's, not 1990's not 2000's, but like a 21st century website. Neat! Next class we will continue to work on these projects and make a logout function, a search bar for twitter, as well as making some SQL 'functions' to be able to replicate twitter as well as possible. Until then, Bradley out.
