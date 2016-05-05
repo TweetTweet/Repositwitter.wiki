@@ -4,3 +4,11 @@ Here is where the group lists ideas. Basically things that we think of as we mov
 
 - Make the Background Blue for all pages (replicating twitter) 
 - Have everyone get github desktop 
+
+## Ideas from classes 2 & 3
+
+-Create a trending page
+-Create overlapping profile on top of cover photo 
+-allow users to create cover photos
+-Make the login page as vibrant and inviting as possible
+
