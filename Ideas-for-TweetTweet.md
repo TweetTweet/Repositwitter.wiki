@@ -12,3 +12,7 @@ Here is where the group lists ideas. Basically things that we think of as we mov
 * allow users to create cover photos
 * Make the login page as vibrant and inviting as possible
 
+## Ideas from class #4
+
+* Have everyone use github desktop 
+* Changing the login font positioning (to make it more centered) 
