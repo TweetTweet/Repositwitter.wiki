@@ -16,3 +16,9 @@ Here is where the group lists ideas. Basically things that we think of as we mov
 
 * Have everyone use github desktop 
 * Changing the login font positioning (to make it more centered) 
+
+## Ideas from class 5 + 
+
+* Create hover effect for navbar 
+* Have infinite scrolling on twitter app (I dont think this is too hard to impliment) 
+* Create ALERTS that pop up in chrome. This just shows off our coding skill. 
