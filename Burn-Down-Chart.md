@@ -5,5 +5,5 @@ Here is our burn-down chart that we have created. A burn down chart is essential
 ### Burndown Chart as of April 30'th (#1) 
 ![](http://i.imgur.com/Nh2h9Tg.png)
 ### Burndown Chart as of _______ (#2)
-
+![](http://i.imgur.com/VXuAMMa.png?1)
 ### Burndown Chart as of _______ (#3)
