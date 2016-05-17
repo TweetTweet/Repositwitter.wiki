@@ -12,7 +12,7 @@
 - Chief Designer / Code Tester / Creation of Help Page 
 
 **Technology used:**
-- Mitch used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and coded with the Adobe Dreamweaver IDE
+- Mitch used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and coded with Sublime Text 3.
 
 # **Run** 
 
